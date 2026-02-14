@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Valentine Surprise ❤️</title>
+<style>
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #ffafbd, #ffc3a0);
+  color: #fff;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+button {
+  padding: 15px 30px;
+  font-size: 20px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background-color: #ff6f91;
+  color: white;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #ff3c6b;
+}
+
+h1, p {
+  margin: 10px;
+  animation: fadein 1s ease-in;
+}
+
+@keyframes fadein {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+</style>
+</head>
+<body>
+
+<h1>Hey my love 💖</h1>
+<p>Do you want your Valentine surprise gift? 🎁</p>
+<button onclick="step1()">Yes! 😍</button>
+
+<script>
+function step1() {
+  document.body.innerHTML = `
+    <h1>Are you ready for a little game? 🎲</h1>
+    <p>Click the button to see your surprise!</p>
+    <button onclick="step2()">Next 💌</button>
+  `;
+}
+
+function step2() {
+  document.body.innerHTML = `
+    <h1>I love you so much amiii 💖</h1>
+    <p>Your Valentine gift is on the way 🎁✨</p>
+    <p>Distance cannot stop our love ❤️</p>
+    <button onclick="step3()">Final Surprise 🎉</button>
+  `;
+}
+
+function step3() {
+  document.body.innerHTML = `
+    <h1>💖 Happy Valentine’s Day 💖</h1>
+    <p>This gift is all for you, my love 🥰</p>
+    <img src="https://i.pinimg.com/originals/6e/87/3d/6e873d1a18f7a2351a46b9d49f2dc045.gif" width="250" />
+    <p>Click back anytime to see this again! 😘</p>
+  `;
+}
+</script>
+
+</body>
+</html>
